@@ -19,3 +19,8 @@ Expected output:
 ```text
 Hello World!
 ```
+
+## Run with VS Code UI
+- Open [hello.java](hello.java).
+- Click "Run" above [`hello.main`](hello.java) or use Run > Run Without Debugging (requires Java extensions).
+
